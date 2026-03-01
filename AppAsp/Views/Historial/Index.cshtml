@@ -1,0 +1,26 @@
+﻿@model List<Historial>
+
+<h1>Historial de Ingreso Inventario</h1>
+
+
+<table class="table">
+    <thead>
+        <tr><th>Fecha</th><th>Descripción</th><th>Usuario</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var historial in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(m => historial.Fecha) 
+                </td>
+                <td>
+                    @Html.DisplayFor(m => historial.Descripcion) 
+                </td>
+                <td>
+                    @Html.DisplayFor(m => historial.Usuario) 
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

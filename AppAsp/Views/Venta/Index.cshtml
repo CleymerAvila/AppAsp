@@ -1,0 +1,31 @@
+﻿@model List<Venta>
+
+<h1> List de Ventas registradas</h1>
+<br />
+
+
+
+<a class="text-bg-primary btn btn-primary" asp-action="Create">Registrar Venta</a>
+
+<br />
+<table class="table">
+    <thead>
+                <tr><th>Producto</th><th>Cantidad</th><th>Precio</th></tr>
+    </thead>
+    <tbody>
+        @foreach (var venta in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(m => venta.CodProdNavigation.Nombre) 
+                </td>
+                <td>
+                    @Html.DisplayFor(m => venta.Cantidad) 
+                </td>
+                <td>
+                    @Html.DisplayFor(m => venta.Precio) 
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

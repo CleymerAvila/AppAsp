@@ -1,0 +1,34 @@
+﻿
+@{
+    Layout = "_LayoutLogin";
+}
+
+@model AppAsp.Models.ViewModels.LoginViewModel;
+
+
+
+
+<div class="container mt-5">
+    <h2 class="text-center"> Iniciar Sesión</h2>
+    <hr />
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <form asp-action="Login">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+                <div class="form-group">
+                    <label asp-for="Email" class=""></label>
+                    <input type="text" asp-for="Email" class="form-control" />
+                    <span asp-validation-for="Email" class="text-danger"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Clave" class=""></label>
+                    <input type="password" asp-for="Clave" class="form-control" />
+                    <span asp-validation-for="Clave" class="text-danger"></span>
+                </div>
+                <div>
+                    <input type="submit" value="Iniciar Sesión" class="btn btn-primary" />
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
